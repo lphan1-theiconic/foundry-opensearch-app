@@ -119,7 +119,7 @@
             "type": "string"
           }
         },
-        "required": ["@timestamp", "CVE_ID", "Repository", "Tag"]
+        "required": ["CVE_ID", "Last_assessed", "Repository", "Tag"]
       }
     }
   },

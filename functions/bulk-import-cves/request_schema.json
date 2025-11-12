@@ -1,0 +1,128 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "properties": {
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "@timestamp": {
+            "title": "@timestamp",
+            "type": "string"
+          },
+          "Base_OS": {
+            "title": "Base OS",
+            "type": "string"
+          },
+          "Business_impact": {
+            "title": "Business impact",
+            "type": "string"
+          },
+          "Business_unit": {
+            "title": "Business unit",
+            "type": "string"
+          },
+          "CPS_Rating": {
+            "title": "CPS Rating",
+            "type": "string"
+          },
+          "CVE_First_seen": {
+            "title": "CVE First seen",
+            "type": "string"
+          },
+          "CVE_ID": {
+            "title": "CVE ID",
+            "type": "string"
+          },
+          "CVE_description": {
+            "title": "CVE description",
+            "type": "string"
+          },
+          "CVE_exploited_status": {
+            "title": "CVE exploited status",
+            "type": "string"
+          },
+          "CVE_publication_date": {
+            "title": "CVE publication date",
+            "type": "string"
+          },
+          "CVE_severity": {
+            "title": "CVE severity",
+            "type": "string"
+          },
+          "CVSS_score": {
+            "title": "CVSS score",
+            "type": "string"
+          },
+          "Environment": {
+            "title": "Environment",
+            "type": "string"
+          },
+          "First_assessed": {
+            "title": "First assessed",
+            "type": "string"
+          },
+          "Groups": {
+            "title": "Groups",
+            "type": "string"
+          },
+          "Image_ID": {
+            "title": "Image ID",
+            "type": "string"
+          },
+          "Image_build_date": {
+            "title": "Image build date",
+            "type": "string"
+          },
+          "Image_digest": {
+            "title": "Image digest",
+            "type": "string"
+          },
+          "Is_Base_Image": {
+            "title": "Is Base Image",
+            "type": "string"
+          },
+          "Last_assessed": {
+            "title": "Last assessed",
+            "type": "string"
+          },
+          "Package_name_version": {
+            "title": "Package name version",
+            "type": "string"
+          },
+          "Packages_impacted": {
+            "title": "Packages impacted",
+            "type": "integer"
+          },
+          "Registry": {
+            "title": "Registry",
+            "type": "string"
+          },
+          "Repository": {
+            "title": "Repository",
+            "type": "string"
+          },
+          "Source": {
+            "title": "Source",
+            "type": "string"
+          },
+          "Started_containers": {
+            "title": "Started containers",
+            "type": "integer"
+          },
+          "Stopped_containers": {
+            "title": "Stopped containers",
+            "type": "integer"
+          },
+          "Tag": {
+            "title": "Tag",
+            "type": "string"
+          }
+        },
+        "required": ["@timestamp", "CVE_ID", "Repository", "Tag"]
+      }
+    }
+  },
+  "required": ["items"],
+  "type": "object"
+}

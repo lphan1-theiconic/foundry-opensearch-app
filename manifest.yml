@@ -1,0 +1,57 @@
+app_id: bfdbc6c6c0dc436c973df8dcedd8f78e
+name: Threats Opensearch Domain
+description: ''
+logo: https://assets.falcon.us-2.crowdstrike.com/apps/bfdbc6c6c0dc436c973df8dcedd8f78e/images.png
+vendor: AWS
+vendor_products: []
+use_case: Cloud security
+manifest_version: '2023-05-09'
+ignored: []
+ui:
+  homepage: ''
+  extensions: []
+  pages: {}
+  dashboards: {}
+  navigation: {}
+api_integrations:
+  - id: bd08d559ff6e4883bdeb915520ca173a
+    name: Threats Domain Open API Specification
+    description: ''
+    path: api-integrations/Open_API_Specification.json
+rtr_scripts: []
+collections: []
+auth:
+  scopes: []
+  permissions: {}
+  roles: []
+functions:
+  - id: deb36b38811b405cad67a0821c19c354
+    name: bulk-import-cves
+    config: null
+    description: Bulk import CVEs to Opensearch Index
+    path: functions/bulk-import-cves
+    environment_variables: {}
+    handlers:
+      - name: Bulk import CVEs to Image Vulnerabilities Index
+        description: Bulk import CVEs to Opensearch Index
+        method: POST
+        api_path: /bulk-import-cves
+        payload_type: ''
+        request_schema: request_schema.json
+        response_schema: response_schema.json
+        workflow_integration:
+          id: ceaa2c3745fc4d649f6714fd90818537
+          disruptive: false
+          system_action: false
+          tags:
+            - bfdbc6c6c0dc436c973df8dcedd8f78e
+            - Threats Opensearch Domain
+            - threats
+        permissions: []
+    language: go
+workflows: []
+parsers: []
+logscale:
+  saved_searches: []
+lookup_files: []
+docs: {}

@@ -1,24 +1,13 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "properties": {
-    "items_processed": {
+    "vulnerabilities_processed": {
       "type": "integer",
       "description": "The number of CVE items that were processed during the bulk import operation."
     },
     "message": {
       "type": "string",
       "description": "A message indicating the result of the bulk import operation."
-    },
-    "code": {
-      "type": "integer",
-      "description": "The HTTP status code returned after the bulk import operation."
-    },
-    "errors": {
-      "type": "array",
-      "description": "A list of errors encountered during the bulk import operation, if any.",
-      "items": {
-        "type": "string"
-      }
     },
     "opensearch_response": {
       "type": "object",

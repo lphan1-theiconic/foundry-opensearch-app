@@ -1,0 +1,12 @@
+{
+  "method": "POST",
+  "url": "/bulk-import-cves",
+  "body": {
+    "ObservedTime": "test",
+    "Repository": "test",
+    "Tag": "test",
+    "Registry": "test",
+    "Digest": "test",
+    "VulnerabilityDetails": "test"
+  }
+}

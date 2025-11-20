@@ -49,6 +49,29 @@ functions:
             - threats
         permissions: []
     language: go
+  - id: 33be780dedab4ce9b15447f65747ce3a
+    name: helloworld
+    config: null
+    description: hello world handler
+    path: functions/helloworld
+    environment_variables: {}
+    handlers:
+      - name: hello world from Opensearch
+        description: hello world handler
+        method: POST
+        api_path: /helloworld
+        payload_type: ''
+        request_schema: request_schema.json
+        response_schema: response_schema.json
+        workflow_integration:
+          id: 5984a66ce96d4bc4bfa64e2097621a83
+          disruptive: false
+          system_action: false
+          tags:
+            - bfdbc6c6c0dc436c973df8dcedd8f78e
+            - Threats Opensearch Domain
+        permissions: []
+    language: go
 workflows: []
 parsers: []
 logscale:
